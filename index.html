@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f172a"><title>無人機題庫練習</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div><small>遙控無人機普通操作證</small><h1>每日 20 題</h1></div><button id="install" class="link hide">安裝</button></header>
+<main>
+<section id="home">
+  <div class="card"><p>目前進度</p><h2 id="progressText">載入中</h2><div class="bar"><i id="bar"></i></div><button id="start" class="primary">開始今天的 20 題</button></div>
+  <div class="stats"><div class="card"><b id="accuracy">0%</b><span>正確率</span></div><div class="card"><b id="wrongCount">0</b><span>錯題</span></div><div class="card"><b id="doneCount">0</b><span>已完成</span></div></div>
+  <div class="card"><button id="wrong" class="secondary">重練錯題</button><button id="reset" class="danger">重設進度</button></div>
+</section>
+<section id="quiz" class="hide">
+  <div class="row"><button id="back" class="link">← 返回</button><b id="counter"></b></div><div class="bar"><i id="qbar"></i></div>
+  <div class="card"><small id="chapter"></small><h2 id="question"></h2><div id="options"></div></div>
+  <div class="row"><button id="prev" class="secondary">上一題</button><button id="next" class="primary">下一題</button></div>
+</section>
+<section id="result" class="hide">
+  <div class="card center"><small>本次成績</small><h2 id="score"></h2><p id="message"></p><button id="review" class="secondary">查看錯題</button><button id="finish" class="primary">回首頁</button></div>
+  <div id="reviewList" class="hide"></div>
+</section>
+</main><script src="app.js"></script>
+</body></html>

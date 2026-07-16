@@ -1,0 +1,13 @@
+
+:root{--bg:#f1f5f9;--card:#fff;--text:#0f172a;--muted:#64748b;--blue:#2563eb;--soft:#dbeafe}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;background:var(--bg);color:var(--text)}
+header{position:sticky;top:0;z-index:3;background:#0f172a;color:#fff;padding:max(16px,env(safe-area-inset-top)) 18px 14px;display:flex;justify-content:space-between;align-items:center}
+h1{margin:2px 0 0;font-size:1.35rem}main{max-width:720px;margin:auto;padding:18px 16px calc(36px + env(safe-area-inset-bottom))}
+.card{background:#fff;border-radius:20px;padding:20px;margin-bottom:16px;box-shadow:0 8px 28px #0f172a12}.card p,.card small{color:var(--muted)}
+button{border:0;border-radius:14px;padding:13px 16px;min-height:48px;font:inherit;font-weight:700}.primary{background:var(--blue);color:#fff;width:100%}.secondary{background:var(--soft);color:#1d4ed8;width:100%;margin-top:8px}
+.link{background:transparent;color:inherit}.danger{background:transparent;color:#b91c1c;width:100%;margin-top:8px}.bar{height:10px;background:#e2e8f0;border-radius:999px;overflow:hidden;margin:14px 0 20px}.bar i{display:block;height:100%;background:var(--blue);width:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stats .card{text-align:center;padding:16px 8px}.stats b{display:block;font-size:1.4rem}.stats span{font-size:.8rem;color:var(--muted)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center}.row:first-child{display:flex;justify-content:space-between}.row button{margin:0}
+#question{font-size:1.15rem;line-height:1.65}#options{display:grid;gap:10px}.option{display:flex;gap:12px;text-align:left;width:100%;background:#fff;border:2px solid #e2e8f0;color:var(--text)}.option.sel{border-color:var(--blue);background:var(--soft)}
+.key{display:grid;place-items:center;flex:0 0 30px;height:30px;border-radius:50%;background:#e2e8f0}.sel .key{background:var(--blue);color:#fff}.center{text-align:center}.center h2{font-size:2.3rem}
+.review .bad,.review .good{padding:10px 12px;border-radius:12px;margin-top:8px}.bad{background:#fee2e2;color:#991b1b}.good{background:#dcfce7;color:#166534}.hide{display:none!important}
